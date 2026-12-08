@@ -112,7 +112,7 @@ var TRANSLATIONS = {
     'about.overview.downloadCv': 'Descargar este CV...',
     'about.workExperience': 'Experiencia laboral',
     'about.workExperience.sectors': 'Sectores',
-    'about.workExperience.years': 'anos',
+    'about.workExperience.years': 'años',
     'about.workExperience.clients': 'clientes',
     'about.workExperience.public': 'Público',
     'about.workExperience.international': 'Internacional',
